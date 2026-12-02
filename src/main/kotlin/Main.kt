@@ -2,6 +2,7 @@ import kotlin.system.exitProcess
 
 val days = mapOf(
     1 to mapOf(1 to { day01.part1() }, 2 to { day01.part2() }),
+    2 to mapOf(1 to { day02.part1() }, 2 to { day02.part2() }),
 )
 
 fun main(args: Array<String>) {
